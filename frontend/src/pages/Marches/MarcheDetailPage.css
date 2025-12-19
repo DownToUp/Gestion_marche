@@ -1,0 +1,99 @@
+/* MarcheDetailPage.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  --primary-h: 220;
+  --primary-s: 80%;
+  --primary-l: 55%;
+  --bg-h: 210;
+  --bg-s: 30%;
+  --bg-l: 96%;
+  --card-bg: rgba(255, 255, 255, 0.25);
+  --card-blur: 12px;
+  --border-radius: 12px;
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, hsl(var(--bg-h), var(--bg-s), var(--bg-l)) 0%, hsl(var(--bg-h), var(--bg-s), 90%) 100%);
+  color: hsl(var(--primary-h), 15%, 20%);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h2 {
+  font-weight: 700;
+  color: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: var(--card-bg);
+  backdrop-filter: blur(var(--card-blur));
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255,255,255,0.18);
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+}
+
+.card-header {
+  background: linear-gradient(90deg, hsl(var(--primary-h), var(--primary-s), 70%) 0%, hsl(var(--primary-h), var(--primary-s), 55%) 100%);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+
+.table th, .table td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.table thead {
+  background: rgba(255,255,255,0.2);
+  font-weight: 600;
+}
+
+.table tbody tr:nth-child(even) {
+  background: rgba(255,255,255,0.1);
+}
+
+.alert-info {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: hsl(var(--primary-h), 20%, 20%);
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Micro‑animation for loading */
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.loading {
+  animation: pulse 1.5s infinite ease-in-out;
+}

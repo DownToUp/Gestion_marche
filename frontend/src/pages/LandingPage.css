@@ -1,0 +1,60 @@
+.landing-page-wrapper {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Remplacez l'URL par une image de votre choix sur le thème de la logistique, des marchés, etc. */
+  background: url('https://images.unsplash.com/photo-1578575437136-7242e3a2295a?q=80&w=2070') no-repeat center center;
+  background-size: cover;
+}
+
+.landing-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Superposition sombre pour la lisibilité */
+}
+
+.landing-content {
+  position: relative; /* Pour s'assurer qu'il est au-dessus de l'overlay */
+  z-index: 1;
+}
+
+.landing-content h1, .landing-content p {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Ombre sur le texte pour le faire ressortir */
+}
+
+/* Styles pour la page de connexion */
+.login-page-background {
+  background-color: #f8f9fa; /* Un gris très clair */
+  background-image: linear-gradient(to top, #e6e9f0 0%, #eef1f5 100%);
+  min-height: 100vh;
+  display: flex;
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.login-card {
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 3rem rgba(0,0,0,.175)!important;
+}
+
+/* Styles pour la page de connexion */
+.login-page-background {
+  background-color: #f8f9fa; /* Un gris très clair */
+  background-image: linear-gradient(to top, #e6e9f0 0%, #eef1f5 100%);
+  min-height: 100vh;
+  display: flex;
+}

@@ -1,0 +1,222 @@
+-- Table Fournisseur
+CREATE TABLE fournisseur (
+    codfour SERIAL PRIMARY KEY,
+    abrfour VARCHAR(50),
+    designation VARCHAR(150),
+    adresse VARCHAR(200),
+    tel VARCHAR(20),
+    fax VARCHAR(20),
+    representant VARCHAR(100),
+    email VARCHAR(100)
+);
+
+-- Table Bénéficiaire
+CREATE TABLE beneficiaire (
+    codbeni SERIAL PRIMARY KEY,
+    beneficiaire VARCHAR(150) NOT NULL
+);
+
+-- Table Famille
+CREATE TABLE famille (
+    codfam SERIAL PRIMARY KEY,
+    famille VARCHAR(100),
+    codclas INTEGER
+);
+
+-- Table Unité
+CREATE TABLE unite (
+    codunite SERIAL PRIMARY KEY,
+    designation VARCHAR(100) NOT NULL
+);
+
+-- Table Article
+CREATE TABLE article (
+    codart SERIAL PRIMARY KEY,
+    designation VARCHAR(150) NOT NULL,
+    codfam INTEGER REFERENCES famille(codfam),
+    unite INTEGER REFERENCES unite(codunite),
+    pu NUMERIC(12,2)
+);
+
+-- Table Projet
+CREATE TABLE projet (
+    num SERIAL PRIMARY KEY,
+    designation VARCHAR(255) NOT NULL,
+    codbeni INTEGER REFERENCES beneficiaire(codbeni),
+    nrtnrj VARCHAR(100)
+);
+
+-- Table Marché
+CREATE TABLE marche (
+    id_marche SERIAL PRIMARY KEY,
+    reference VARCHAR(150) UNIQUE NOT NULL,
+    objet VARCHAR(200),
+    date_marche DATE,
+    montant NUMERIC(14,2),
+    codfour INTEGER REFERENCES fournisseur(codfour),
+    codfam INTEGER REFERENCES famille(codfam),
+    observation TEXT,
+    etat VARCHAR(50) DEFAULT 'en_cours',
+    type_achat VARCHAR(50) DEFAULT 'MARCHE'
+);
+
+-- Table Avenant (lié à Marché)
+CREATE TABLE avenant (
+    id_avenant SERIAL PRIMARY KEY,
+    id_marche INTEGER REFERENCES marche(id_marche) ON DELETE CASCADE NOT NULL,
+    reference VARCHAR(150) UNIQUE NOT NULL,
+    objet VARCHAR(200),
+    montant NUMERIC(14,2),
+    observation TEXT,
+    date_demande DATE DEFAULT now(),
+    etat VARCHAR(50) DEFAULT 'en_attente', -- 'en_attente', 'accepte', 'refuse'
+    date_reponse DATE,
+    justificatif_path VARCHAR(255), -- Chemin vers le fichier justificatif uploadé
+    created_by_user_id INTEGER REFERENCES utilisateur(id_user)
+);
+
+-- Table Bon de Commande
+CREATE TABLE boncde (
+    numbon SERIAL PRIMARY KEY,
+    titre VARCHAR(150),
+    datbon DATE,
+    type VARCHAR(50),
+    findatelivraison DATE,
+    codfour INTEGER REFERENCES fournisseur(codfour),
+    beneficiaire INTEGER REFERENCES beneficiaire(codbeni),
+    libcde VARCHAR(200),
+    avenant VARCHAR(200),
+    montantave NUMERIC(12,2),
+    datfinavn DATE,
+    reference VARCHAR(150),
+    realise VARCHAR(100),
+    montant NUMERIC(12,2),
+    delais VARCHAR(100),
+    objet VARCHAR(200),
+    respdelais VARCHAR(100),
+    resconseption VARCHAR(100),
+    nbrecollabo INTEGER,
+    montantcollabo NUMERIC(12,2),
+    observation TEXT,
+    datmaj DATE,
+    marche_id INTEGER REFERENCES marche(id_marche) -- association directe avec marché
+);
+
+-- Table PV Réception
+CREATE TABLE pv_reception (
+    id_pv SERIAL PRIMARY KEY,
+    num_pv VARCHAR(100) UNIQUE NOT NULL,
+    date_pv DATE,
+    commande_id INTEGER REFERENCES boncde(numbon),
+    montant NUMERIC(14,2),
+    observation TEXT
+);
+
+-- Table Bon de Livraison
+CREATE TABLE bonlivraison (
+    numbl SERIAL PRIMARY KEY,
+    codfour INTEGER REFERENCES fournisseur(codfour),
+    type VARCHAR(50),
+    datebl DATE,
+    numbon INTEGER REFERENCES boncde(numbon),
+    titre VARCHAR(150),
+    refpvrecep VARCHAR(150),
+    reference VARCHAR(150),
+    projet INTEGER REFERENCES projet(num)
+);
+
+-- Table Article/Bonlivraison (détail livré)
+CREATE TABLE artbl (
+    numbl INTEGER REFERENCES bonlivraison(numbl) ON DELETE CASCADE,
+    codfour INTEGER REFERENCES fournisseur(codfour),
+    type VARCHAR(50),
+    codart INTEGER REFERENCES article(codart),
+    qterecu NUMERIC(12,2),
+    PRIMARY KEY (numbl, codart)
+);
+
+-- Table Article/BonCommande (détail commandé)
+CREATE TABLE artboncde (
+    numbon INTEGER REFERENCES boncde(numbon) ON DELETE CASCADE,
+    codart INTEGER REFERENCES article(codart),
+    titre VARCHAR(150),
+    qtedde NUMERIC(12,2),
+    qterecu NUMERIC(12,2),
+    pu NUMERIC(12,2),
+    datmaj DATE,
+    PRIMARY KEY (numbon, codart)
+);
+
+-- Table Article/BonCommande Details (détail commandé par lot et bénéficiaire)
+CREATE TABLE artboncde_details (
+    id_artboncde_detail SERIAL PRIMARY KEY,
+    numbon INTEGER NOT NULL REFERENCES boncde(numbon) ON DELETE CASCADE,
+    codart INTEGER NOT NULL REFERENCES article(codart)
+);
+
+-- Table Etat Besoin et Détails d'Allocation
+CREATE TABLE etatbesoin (
+    num SERIAL PRIMARY KEY,
+    codbeni INTEGER REFERENCES beneficiaire(codbeni),
+    date DATE,
+    projet VARCHAR(150),
+    reference VARCHAR(150)
+);
+
+CREATE TABLE artetatbesoin (
+    num INTEGER REFERENCES etatbesoin(num) ON DELETE CASCADE,
+    codbeni INTEGER REFERENCES beneficiaire(codbeni),
+    codart INTEGER REFERENCES article(codart),
+    qteall NUMERIC(12,2),
+    PRIMARY KEY (num, codart)
+);
+
+CREATE TABLE marche_details (
+    id_marche_detail SERIAL PRIMARY KEY,
+    id_marche INTEGER REFERENCES marche(id_marche) ON DELETE CASCADE,
+    titre_marche VARCHAR(200),
+    codfour INTEGER REFERENCES fournisseur(codfour),
+    codart INTEGER REFERENCES article(codart) ON DELETE CASCADE,
+    codbeni INTEGER REFERENCES beneficiaire(codbeni) ON DELETE CASCADE,
+    nom_beneficiaire VARCHAR(150),
+    qte_demandee NUMERIC(12,2) NOT NULL,
+    qte_recue NUMERIC(12,2) DEFAULT 0,
+    prix_unitaire NUMERIC(12,2),
+    date_maj TIMESTAMP DEFAULT now(),
+    UNIQUE (id_marche, codart, codbeni)
+);
+
+-- Table Notifications (pour traces et logs utilisateur)
+CREATE TABLE notifications (
+    id_notification SERIAL PRIMARY KEY,
+    id_user INTEGER,
+    message TEXT NOT NULL,
+    type VARCHAR(20) DEFAULT 'info',
+    is_read BOOLEAN DEFAULT false,
+    link VARCHAR(255),
+    created_at TIMESTAMP DEFAULT now()
+);
+
+-- Table Suivi Article
+CREATE TABLE suiviart (
+    codart INTEGER REFERENCES article(codart),
+    date DATE NOT NULL,
+    typemvvt VARCHAR(50),
+    codbeni INTEGER REFERENCES beneficiaire(codbeni),
+    projet INTEGER REFERENCES projet(num),
+    qtemvvt NUMERIC(12,2),
+    reference VARCHAR(100),
+    PRIMARY KEY (codart, date, codbeni)
+);
+
+CREATE TABLE utilisateur (
+    id_user SERIAL PRIMARY KEY,
+    nom_complet VARCHAR(100) NOT NULL,
+    login VARCHAR(50) UNIQUE NOT NULL,
+    email VARCHAR(100) UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+    bureau VARCHAR(100),
+    avatar_url VARCHAR(255),
+    created_at TIMESTAMP DEFAULT now(),
+    last_login TIMESTAMP
+);

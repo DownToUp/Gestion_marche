@@ -1,0 +1,52 @@
+/* Basic styles for the layout */
+.wrapper {
+  display: flex;
+  width: 100%;
+  align-items: stretch;
+}
+
+#sidebar {
+  min-width: 250px;
+  max-width: 250px;
+  min-height: 100vh;
+  transition: all 0.3s;
+}
+
+#sidebar.active {
+  margin-left: -250px;
+}
+
+#content {
+  width: 100%;
+  padding: 20px;
+  min-height: 100vh;
+  transition: all 0.3s;
+}
+
+.sidebar-header {
+  padding: 20px;
+  background: #6d7fcc;
+  color: white;
+}
+
+ul.components {
+  padding: 20px 0;
+}
+
+ul p {
+  color: #fff;
+  padding: 10px;
+}
+
+ul li a {
+  padding: 10px;
+  font-size: 1.1em;
+  display: block;
+  color: #333;
+  text-decoration: none;
+}
+
+ul li a:hover, ul li a.active {
+  color: #7386D5;
+  background: #fff;
+}

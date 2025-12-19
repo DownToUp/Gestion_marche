@@ -1,0 +1,50 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "logs\\.4d2337656df19d4661401eeb82570507e0fe59a7-audit.json",
+    "files": [
+        {
+            "date": 1764958909201,
+            "name": "logs\\application-2025-12-05.log",
+            "hash": "eefccb78e2f33247c968b1e8ada73d273ce4b47a79a27427f76581133493a245"
+        },
+        {
+            "date": 1765052427625,
+            "name": "logs\\application-2025-12-06.log",
+            "hash": "8520b640024143069a668df8de1e7c5215c46eb3301c8a1d31d6b1e92a3cd0a7"
+        },
+        {
+            "date": 1765129730079,
+            "name": "logs\\application-2025-12-07.log",
+            "hash": "105933d4a741822aa16fb04c189bd0d6d1de38be464a8a6e1c08f2fd03e791f6"
+        },
+        {
+            "date": 1765307581173,
+            "name": "logs\\application-2025-12-09.log",
+            "hash": "f428c39d40fc543430945e9bd3c0097f77c7a1e8193c4698bc2a3632cccd1c7e"
+        },
+        {
+            "date": 1765824474294,
+            "name": "logs\\application-2025-12-15.log",
+            "hash": "e0367b0ad48409b57fe7082201e0a396867362e17424431bbe8e4b88889fe2ce"
+        },
+        {
+            "date": 1765910258241,
+            "name": "logs\\application-2025-12-16.log",
+            "hash": "1dedc1591ea8ba1b762b13cf62b63f842c8e9828df62f89997c416e0117c2896"
+        },
+        {
+            "date": 1765999067350,
+            "name": "logs\\application-2025-12-17.log",
+            "hash": "ce4e096c0f97277f481be6646c6d8850af4f07fb4a9d9534752a71c8d79f902b"
+        },
+        {
+            "date": 1766150977711,
+            "name": "logs\\application-2025-12-19.log",
+            "hash": "1b158d9fd8493f2f5b49b4fa233c7d7bbbb5d62e5cedd32b297e53b71296f2d6"
+        }
+    ],
+    "hashType": "sha256"
+}

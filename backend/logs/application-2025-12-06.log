@@ -1,0 +1,394 @@
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:20:27"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:20:27"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:20:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:20:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:20:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:20:31"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:20:34","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0NzA5MDUzLCJleHAiOjE3NjQ3MTI2NTN9.qpDojYpDbFq7iicxIcr_v1zrZmiI1L-oyjYDwpWVl8M"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:20:34","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0NzA5MDUzLCJleHAiOjE3NjQ3MTI2NTN9.qpDojYpDbFq7iicxIcr_v1zrZmiI1L-oyjYDwpWVl8M"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:20:34"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:20:34","where":"paramètre de portail non nommé $1 = '...'"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:20:34"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:20:34"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:20:34"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:20:34","where":"paramètre de portail non nommé $1 = '...'"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:20:34"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:20:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:20:34"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:20:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:01"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:01"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:31"}
+{"level":"info","message":"Connexion réussie pour: raouf","timestamp":"2025-12-06 21:21:33"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:33"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:33"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:48"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:48"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:48"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:48"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:21:50"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:21:50"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:21:50"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:21:50","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:21:50","where":"paramètre de portail non nommé $1 = '...'"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:21:50","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:50"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:21:50"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:50"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:21:50"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:50"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:21:50"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:21:50"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:21:50","where":"paramètre de portail non nommé $1 = '...'"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:01"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:01"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:22:29","where":"paramètre de portail non nommé $1 = '...'"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:22:29","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0NzA5MDUzLCJleHAiOjE3NjQ3MTI2NTN9.qpDojYpDbFq7iicxIcr_v1zrZmiI1L-oyjYDwpWVl8M"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:22:29"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:22:29","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0NzA5MDUzLCJleHAiOjE3NjQ3MTI2NTN9.qpDojYpDbFq7iicxIcr_v1zrZmiI1L-oyjYDwpWVl8M"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:22:29","where":"paramètre de portail non nommé $1 = '...'"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:22:29"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:22:29"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:22:29"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:22:29"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:29"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:22:29"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:22:31","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0NzA5MDUzLCJleHAiOjE3NjQ3MTI2NTN9.qpDojYpDbFq7iicxIcr_v1zrZmiI1L-oyjYDwpWVl8M"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:22:31","where":"paramètre de portail non nommé $1 = '...'"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:22:31","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0NzA5MDUzLCJleHAiOjE3NjQ3MTI2NTN9.qpDojYpDbFq7iicxIcr_v1zrZmiI1L-oyjYDwpWVl8M"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:22:31","where":"paramètre de portail non nommé $1 = '...'"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:31"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:22:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:31"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:22:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:31"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:22:31"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:22:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:31"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:22:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:31"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:22:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:22:32"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:22:32","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0NzA5MDUzLCJleHAiOjE3NjQ3MTI2NTN9.qpDojYpDbFq7iicxIcr_v1zrZmiI1L-oyjYDwpWVl8M"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:22:32"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:22:32"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:22:32","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0NzA5MDUzLCJleHAiOjE3NjQ3MTI2NTN9.qpDojYpDbFq7iicxIcr_v1zrZmiI1L-oyjYDwpWVl8M"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:22:32"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:22:32"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:22:32"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:22:32","where":"paramètre de portail non nommé $1 = '...'"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:22:32"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:22:32","where":"paramètre de portail non nommé $1 = '...'"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:23:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:23:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:23:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:23:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:04"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:24:04"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:24:04","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:24:04","where":"paramètre de portail non nommé $1 = '...'"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:24:04","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:04"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:24:04"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:24:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:04"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:24:04"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:24:04"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:24:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:04"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:24:04","where":"paramètre de portail non nommé $1 = '...'"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:24:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:25:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:25:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:25:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:25:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:26:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:26:04"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:26:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:26:34"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:01"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:01"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:27:01","where":"paramètre de portail non nommé $1 = '...'"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:27:01","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:02"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:27:02","where":"paramètre de portail non nommé $1 = '...'"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:02"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:27:02","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:27:02"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:02"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:27:02"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:27:02"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:02"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:27:02"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:02"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:02"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:27:02"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:02"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:27:02"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:27:07","where":"paramètre de portail non nommé $1 = '...'"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:27:07","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:07"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:27:07","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:07"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:27:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:07"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:27:07"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la récupération des articles du marché undefined","timestamp":"2025-12-06 21:27:07"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:27:07"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché undefined","timestamp":"2025-12-06 21:27:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:07"}
+{"code":"22P02","file":"numutils.c","length":177,"level":"error","line":"618","message":"Erreur récupération commandes syntaxe en entrée invalide pour le type integer : « undefined »","name":"error","routine":"pg_strtoint32_safe","severity":"ERREUR","stack":"error: syntaxe en entrée invalide pour le type integer : « undefined »\n    at D:\\Gestion-marché app\\backend\\node_modules\\pg-pool\\index.js:45:11\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async exports.getCommandesByMarche (D:\\Gestion-marché app\\backend\\controllers\\commande.controller.js:59:26)","timestamp":"2025-12-06 21:27:07","where":"paramètre de portail non nommé $1 = '...'"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:07"}
+{"error":"syntaxe en entrée invalide pour le type integer : « undefined »","level":"error","message":"Erreur lors de la génération du rapport pour le marché undefined","timestamp":"2025-12-06 21:27:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:37"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:27:37"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:28:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:28:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:28:37"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:28:37"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:28:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:28:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:28:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:29:19"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:29:19"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:29:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:29:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:30:19"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:30:19"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:30:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:30:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:30:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:31:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:31:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:31:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:31:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:36"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:36"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:36"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:36"}
+{"error":"l'opérateur n'existe pas : character varying = integer","level":"error","message":"Erreur lors de la récupération du marché 4","timestamp":"2025-12-06 21:32:43"}
+{"error":"l'opérateur n'existe pas : character varying = integer","level":"error","message":"Erreur lors de la récupération du marché 4","timestamp":"2025-12-06 21:32:43"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:46"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 21:32:49"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:32:49","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 21:32:49"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:32:49","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 21:32:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:49"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 21:32:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:49"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:52"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:52"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 21:32:55"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:32:55","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 21:32:55"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 21:32:55","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDUyNDkzLCJleHAiOjE3NjUwNTYwOTN9.oTFXP84FoPLY2ZrTAvIe0eKqx5xy4_6NxvhuUBOb9ug"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 21:32:55"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:55"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 21:32:55"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:32:55"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:33:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:33:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:33:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:33:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:34:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 21:34:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:44:22"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:44:22"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:44:22"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:44:22"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:44:35"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:44:35"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:44:52"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:44:52"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:45:13"}
+{"article":{"codart":"PR001","codfam":3,"designation":"Brique de 12","pu":"1.24","unite":3},"level":"info","message":"Nouvel article créé","timestamp":"2025-12-06 22:45:13"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:45:13"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:45:32"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:45:52"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:45:52"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:00"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:00"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 22:46:02"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 22:46:02","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 22:46:02"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 22:46:02"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 22:46:02","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 22:46:02"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:02"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:02"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:16"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:16"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:16"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 22:46:19"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 22:46:19","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 22:46:19","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 22:46:19"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 22:46:19"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:19"}
+{"error":"la colonne f.id n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 22:46:19"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:22"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:52"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:46:52"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:47:22"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:47:22"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:45"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:46"}
+{"error":"la colonne « nom_lot » n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 22:48:54"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 22:48:54"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 22:48:54","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:54"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 22:48:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:54"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 22:48:54","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:54"}
+{"error":"la colonne « nom_lot » n'existe pas","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 22:48:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:48:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:49:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:49:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:49:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:49:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:50:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:50:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:50:27"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:50:42"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:50:55"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:50:55"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:51:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:51:24"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:51:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:51:54"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:53:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:53:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:54:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:54:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:55:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:55:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:56:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:56:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:57:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:57:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:58:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:58:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:59:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 22:59:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:00:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:00:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:01:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:01:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:01:29"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:01:47"}
+{"error":"la colonne « nom_lot » n'existe pas","level":"error","message":"Erreur récupération lots marché 4","timestamp":"2025-12-06 23:01:47"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:03"}
+{"error":"res.json is not a function","level":"error","message":"Erreur lors de la récupération du détail complet du marché 4","timestamp":"2025-12-06 23:02:03"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:31"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:38"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:38"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 23:02:40","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 23:02:41","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 23:02:41"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 23:02:41"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 23:02:48"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 23:02:48","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 23:02:48"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:48"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 23:02:48","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY0OTYxODc1LCJleHAiOjE3NjQ5NjU0NzV9.FXMBvsVd0H7muZKcHwX98CdJqq8OOiuSTg-KYOaDs0E"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:48"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:48"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:48"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:48"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:02:48"}
+{"level":"info","message":"Connexion réussie pour: raouf","timestamp":"2025-12-06 23:02:57"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:03:09"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:03:09"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:03:09"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:03:09"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 23:03:15","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDU4NTc3LCJleHAiOjE3NjUwNjIxNzd9.RG-a1jp4HFgDi70C0yeYQ-Y8ufp1QTKgWxJS34RNKcI"}
+{"error":"secret or public key must be provided","level":"warn","message":"Tentative d'accès avec un token invalide","timestamp":"2025-12-06 23:03:15","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjozLCJsb2dpbiI6InJhb3VmIiwicHJpdmlsZWdlIjoiYWRtaW4ifSwiaWF0IjoxNzY1MDU4NTc3LCJleHAiOjE3NjUwNjIxNzd9.RG-a1jp4HFgDi70C0yeYQ-Y8ufp1QTKgWxJS34RNKcI"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 23:03:15"}
+{"error":"la relation « artbl » n'existe pas","level":"error","message":"Erreur lors de la génération du rapport pour le marché 4","timestamp":"2025-12-06 23:03:15"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:03:15"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:03:28"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:03:28"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:03:58"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:03:58"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:04:41"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:04:42"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:04:58"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:04:58"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:05:28"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:05:28"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:05:58"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:05:58"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:07:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:07:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:08:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:08:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:09:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:09:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:10:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:10:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:11:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:11:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:12:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:12:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:12:28"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:12:28"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:12:58"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:12:59"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:14:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:14:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:15:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:15:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:16:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:16:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:17:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:17:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:18:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:18:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:19:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:19:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:20:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:20:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:21:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:21:08"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:22:07"}
+{"level":"info","message":"Connexion à la base de données établie.","timestamp":"2025-12-06 23:22:07"}
